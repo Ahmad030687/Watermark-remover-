@@ -2,5 +2,5 @@ fastapi
 uvicorn
 gunicorn
 opencv-python-headless
-numpy==1.26.4
+numpy
 python-multipart
